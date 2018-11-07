@@ -1,1 +1,1 @@
-# A Collaborative Location-Based Art Game
+## A Collaborative Location-Based Art Game
