@@ -1,1 +1,1 @@
-What up.
+# A Collaborative Location-based Art Game
